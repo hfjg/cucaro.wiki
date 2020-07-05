@@ -9,7 +9,7 @@ The body consists of a [custom storage box](https://www.eurobox.de/produktkatalo
 
 ### Electronics
 Following electronic components are located inside the body, all connected via CAN-Bus.
-1. MECU (Main Electronic Control Unit, Raspberry PI4)
+1. [MECU](https://github.com/hfjg/cucaro/wiki/CuCaRo-MECU) (Main Electronic Control Unit, Raspberry PI4)
 2. OROCON (On-Reset-Off-Control)
 
 TBD
